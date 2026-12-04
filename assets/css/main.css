@@ -2786,44 +2786,97 @@ a.highlight-item {
   margin: var(--space-lg) 0 var(--space-md);
 }
 
-.mic-round-reveal {
+.mic-round-reveal,
+.mic-reveal {
   margin: 0 0 var(--space-2xl);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  background: var(--color-bg-elevated);
-  overflow: hidden;
+  border: none;
+  background: transparent;
 }
 
-.mic-round-reveal > summary {
+.mic-round-reveal > summary,
+.mic-reveal > summary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  width: fit-content;
+  max-width: 100%;
   cursor: pointer;
   list-style: none;
-  padding: 0.7rem 1rem;
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--color-text-secondary);
+  padding: 0.7rem 1.35rem;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.03) 48%, rgba(0, 0, 0, 0.25) 100%),
+    var(--color-bg-card);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 8px 20px rgba(0, 0, 0, 0.35);
+  color: var(--color-white);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   user-select: none;
+  transition:
+    transform var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    background var(--transition-fast);
 }
 
-.mic-round-reveal > summary::-webkit-details-marker {
+.mic-round-reveal > summary::-webkit-details-marker,
+.mic-reveal > summary::-webkit-details-marker {
   display: none;
 }
 
-.mic-round-reveal > summary::before {
-  content: "▸ ";
-  color: var(--color-accent);
+.mic-round-reveal > summary::before,
+.mic-reveal > summary::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 10px rgba(230, 57, 70, 0.7);
+  flex-shrink: 0;
 }
 
-.mic-round-reveal[open] > summary::before {
-  content: "▾ ";
+.mic-round-reveal > summary:hover,
+.mic-reveal > summary:hover {
+  border-color: rgba(230, 57, 70, 0.45);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 10px 24px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(230, 57, 70, 0.12);
 }
 
-.mic-round-reveal[open] > summary {
-  color: var(--color-white);
-  border-bottom: 1px solid var(--color-border);
+.mic-round-reveal > summary:active,
+.mic-reveal > summary:active {
+  transform: translateY(0);
 }
 
-.mic-round-reveal-body {
-  padding: 0.85rem 1rem 1rem;
+.mic-round-reveal[open] > summary,
+.mic-reveal[open] > summary {
+  border-color: rgba(230, 57, 70, 0.55);
+  background:
+    linear-gradient(180deg, rgba(230, 57, 70, 0.28) 0%, rgba(230, 57, 70, 0.1) 45%, rgba(0, 0, 0, 0.3) 100%),
+    var(--color-bg-card);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 8px 20px rgba(0, 0, 0, 0.35),
+    0 0 18px rgba(230, 57, 70, 0.18);
+}
+
+.mic-round-reveal-body,
+.mic-reveal-body {
+  margin-top: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-elevated);
 }
 
 .mic-round-reveal-body ul {
@@ -2862,41 +2915,15 @@ a.highlight-item {
 
 .mic-reveal {
   margin: var(--space-2xl) 0 var(--space-xl);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  background: var(--color-bg-elevated);
-  overflow: hidden;
 }
 
 .mic-reveal > summary {
-  cursor: pointer;
-  list-style: none;
-  padding: 1rem 1.25rem;
-  font-weight: 600;
-  color: var(--color-white);
-  background: rgba(255, 255, 255, 0.04);
-  user-select: none;
-}
-
-.mic-reveal > summary::-webkit-details-marker {
-  display: none;
-}
-
-.mic-reveal > summary::after {
-  content: "Show";
-  float: right;
-  color: var(--color-accent);
-  font-weight: 500;
-  font-size: 0.9rem;
-}
-
-.mic-reveal[open] > summary::after {
-  content: "Hide";
+  padding: 0.9rem 1.6rem;
+  font-size: 1rem;
 }
 
 .mic-reveal-body {
   padding: var(--space-lg) var(--space-xl) var(--space-xl);
-  border-top: 1px solid var(--color-border);
 }
 
 .mic-reveal-body > *:first-child {
