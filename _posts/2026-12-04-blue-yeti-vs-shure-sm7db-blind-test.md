@@ -56,20 +56,21 @@ I enabled 48V phantom power on the MOTU so the SM7dB's internal active preamp ha
 
 ![Desk recording position with the Shure SM7dB on a boom arm and the Blue Yeti beside it](/assets/images/sm7db-yeti-desk-setup.jpg)
 
-For most of the testing I used this SM7dB configuration:
+The SM7dB has physical switches on the rear panel. In the tables below, **up** and **down** mean the switch position as seen with the logo readable, matching this photo. I am not using "on/off," because that was too easy to misread.
 
-<img class="post-img-narrow" src="/assets/images/shure-sm7db-controls.jpg" alt="Shure SM7dB rear controls: EQ switches, preamp engaged at +28 dB">
+<img class="post-img-narrow" src="/assets/images/shure-sm7db-controls.jpg" alt="Shure SM7dB rear controls showing bass switch down, presence switch up, preamp engaged at +28 dB">
 
-<div class="mic-settings" markdown="1">
+That photo is the Round 5 Shure configuration:
 
-- **Bass roll-off / low-frequency cut:** ON
-- **Presence boost:** ON
-- **Internal preamp:** ON at +28 dB, not bypassed
-- **48V phantom power on the MOTU:** ON
+| Switch | Position |
+| --- | --- |
+| Top left (bass roll-off / low-frequency cut) | Down |
+| Top right (presence boost) | Up |
+| Preamp / bypass | Right (preamp engaged) |
+| Preamp gain | +28 dB |
+| 48V phantom power on the MOTU | On |
 
-</div>
-
-The SM7dB sounded darker than the Yeti on my voice, so the idea was to cut some low-frequency / proximity buildup and add a little upper-mid presence. I also experimented with the EQ controls on purpose, including turning bass roll-off off for one round, because I did not want the whole experiment to amount to "I accidentally used the wrong Shure voicing."
+I also experimented with other switch combinations across earlier rounds, including putting bass roll-off back to flat for Frodo vs. Bilbo, because I did not want the whole experiment to amount to "I accidentally used the wrong Shure voicing." Per-round switch notes are under each play-along reveal.
 
 I recorded inbound audio with Camtasia. No special audio-enhancement processing was the point of the experiment. Camtasia was just the capture path for both microphones. For the MOTU M2 path, macOS Audio MIDI Setup showed the interface running at 48,000 Hz with 2-channel 24-bit integer audio:
 
@@ -89,7 +90,7 @@ The labels stayed disguised: Mic 1 vs. Mic 2, Mic A vs. Mic B, Frodo vs. Bilbo, 
 
 <div class="mic-play-prompt" markdown="1">
 
-**Put on headphones.** Listen to each pair, pick a winner, then open that round's reveal if you want the microphone identities. When you are done with all four, open the listener results below.
+**Put on headphones.** Listen to each pair, pick a winner, then open that round's reveal if you want the microphone identities and SM7dB switch positions. When you are done with the rounds, open the listener results below.
 
 </div>
 
@@ -112,6 +113,8 @@ The labels stayed disguised: Mic 1 vs. Mic 2, Mic A vs. Mic B, Frodo vs. Bilbo, 
 
 - **Mic 1:** Shure SM7dB
 - **Mic 2:** Blue Yeti
+
+I did not photograph every early switch throw. For this round I believe the SM7dB was in the same family of settings as most of the early tests: presence up, preamp right at +28 dB, phantom on. Treat that as best recollection, not a logged lab note.
 
 </div>
 </details>
@@ -138,12 +141,14 @@ Same labels, different script reading. This is also the pair Muse analyzed.
 - **Mic 1:** Shure SM7dB
 - **Mic 2:** Blue Yeti
 
+Same caveat as Round 1: early-round switch positions were not photographed switch-by-switch.
+
 </div>
 </details>
 
 ### Round 3: Frodo vs. Bilbo
 
-This is the round where the SM7dB had bass roll-off turned off.
+This is the round where I intentionally changed the SM7dB bass switch.
 
 <div class="mic-ab">
   <div class="mic-ab-card">
@@ -162,6 +167,13 @@ This is the round where the SM7dB had bass roll-off turned off.
 
 - **Frodo:** Blue Yeti
 - **Bilbo:** Shure SM7dB
+
+| Switch | Position |
+| --- | --- |
+| Top left (bass roll-off / low-frequency cut) | Down (flat / full bass) |
+| Top right (presence boost) | Not logged with confidence |
+| Preamp / bypass | Right (preamp engaged), gain not re-logged |
+| 48V phantom power on the MOTU | On |
 
 </div>
 </details>
@@ -188,6 +200,41 @@ SEALs is the corrected take after I accidentally uploaded the same file twice on
 - **SEALs:** Blue Yeti
 - **Delta Force:** Shure SM7dB
 
+I do not remember the exact SM7dB EQ switch positions for this round with confidence, so I am not inventing a table for it.
+
+</div>
+</details>
+
+### Round 5: Cedar vs. Oak
+
+A later take with photographed SM7dB switch positions.
+
+<div class="mic-ab">
+  <div class="mic-ab-card">
+    <strong>Cedar</strong>
+    <audio controls preload="metadata" src="/assets/audio/mic-test/round5-shure-sm7db.m4a">Your browser does not support the audio element.</audio>
+  </div>
+  <div class="mic-ab-card">
+    <strong>Oak</strong>
+    <audio controls preload="metadata" src="/assets/audio/mic-test/round5-blue-yeti.m4a">Your browser does not support the audio element.</audio>
+  </div>
+</div>
+
+<details class="mic-round-reveal">
+<summary>Reveal which mic was which</summary>
+<div class="mic-round-reveal-body" markdown="1">
+
+- **Cedar:** Shure SM7dB
+- **Oak:** Blue Yeti
+
+| Switch | Position |
+| --- | --- |
+| Top left (bass roll-off / low-frequency cut) | Down |
+| Top right (presence boost) | Up |
+| Preamp / bypass | Right (preamp engaged) |
+| Preamp gain | +28 dB |
+| 48V phantom power on the MOTU | On |
+
 </div>
 </details>
 
@@ -197,7 +244,7 @@ SEALs is the corrected take after I accidentally uploaded the same file twice on
 
 ## ChatGPT went 4 for 4 for the Yeti
 
-Those four play-along rounds are the four valid blind comparisons. Across all of them, GPT-5.6 Sol independently selected the Blue Yeti.
+Rounds 1 through 4 are the four valid blind comparisons I ran with GPT-5.6 Sol. Across all of them, it independently selected the Blue Yeti. Round 5 was recorded later with photographed switch settings for readers; it is not part of that 4-for-4 ChatGPT tally.
 
 Co-workers listening over Slack landed in the same place. One of them did not need a long write-up. Frodo won "by a mile."
 
@@ -212,11 +259,11 @@ It was wrong. The recording it preferred was the Blue Yeti.
 
 Expectation favored the expensive Shure. Blind preference favored the Yeti. When GPT-5.6 Sol described the sample that later turned out to be the Yeti, it used language like more open, clearer, more natural, better articulation, fuller or more pleasing on my particular voice. Those are listening impressions, not lab results. The useful part is the consistency.
 
-Changing the SM7dB EQ did not flip it. For Frodo vs. Bilbo I disabled bass roll-off and returned the SM7dB's low-frequency response to flat / full. GPT-5.6 Sol still preferred Frodo, which was the Yeti. A co-worker listening blind over Slack landed in the same place:
+Changing the SM7dB EQ did not flip it. For Frodo vs. Bilbo I put the top-left bass switch down for flat / full bass. GPT-5.6 Sol still preferred Frodo, which was the Yeti. A co-worker listening blind over Slack landed in the same place:
 
 ![Slack message preferring Frodo over Bilbo, with the reveal that Frodo was the Yeti and the Shure had bass roll-off off](/assets/images/mic-test-slack-frodo-bilbo.png)
 
-There was also an invalid SEALs vs. Delta Force attempt where I accidentally supplied the same audio twice. ChatGPT correctly detected the duplicates, so that comparison was discarded. After I supplied the correct SEALs recording, it still preferred the Yeti. I do not remember with confidence every SM7dB EQ switch for SEALs vs. Delta Force. I do know I experimented across the testing, including specifically turning bass roll-off off for Frodo vs. Bilbo, and the ChatGPT / Slack preference still favored the Yeti.
+There was also an invalid SEALs vs. Delta Force attempt where I accidentally supplied the same audio twice. ChatGPT correctly detected the duplicates, so that comparison was discarded. After I supplied the correct SEALs recording, it still preferred the Yeti. I do not remember every SM7dB EQ switch for SEALs vs. Delta Force. I do know I experimented across the testing, including the photographed Round 5 settings, and the ChatGPT / Slack preference on Rounds 1 through 4 still favored the Yeti.
 
 ## But the measurements told a different story
 
