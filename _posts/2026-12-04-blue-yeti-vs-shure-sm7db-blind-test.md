@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "I Spent $700 on a Broadcast Mic. A Blind Listener Kept Choosing My Blue Yeti."
+title: "I Spent $760 on a New Microphone Setup. Blind Listeners Kept Choosing My Blue Yeti."
 date: 2026-12-04
 subtitle: "Humans and ChatGPT kept picking the Yeti. Muse picked the Shure. That made it more interesting."
 tags: [audio, microphones, content-creation, experiment]
@@ -56,12 +56,14 @@ I enabled 48V phantom power on the MOTU so the SM7dB's internal active preamp ha
 
 For most of the testing I used this SM7dB configuration:
 
-| Setting | Value |
-| --- | --- |
-| Bass roll-off / low-frequency cut | ON |
-| Presence boost | ON |
-| Internal preamp | ON |
-| 48V phantom power on the MOTU | ON |
+<div class="mic-settings" markdown="1">
+
+- **Bass roll-off / low-frequency cut:** ON
+- **Presence boost:** ON
+- **Internal preamp:** ON
+- **48V phantom power on the MOTU:** ON
+
+</div>
 
 The SM7dB sounded darker than the Yeti on my voice, so the idea was to cut some low-frequency / proximity buildup and add a little upper-mid presence and intelligibility.
 
