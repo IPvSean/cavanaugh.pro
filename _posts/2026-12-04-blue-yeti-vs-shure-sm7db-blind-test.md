@@ -28,7 +28,7 @@ I expected an obvious upgrade. That is not what happened.
   <div class="video-embed video-embed-short">
     <iframe src="https://www.youtube.com/embed/v99ISXD29CM" title="Blue Yeti vs Shure SM7dB blind test Short" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
   </div>
-  <p class="post-with-short-caption">Desk-side version of the story</p>
+  <p class="post-with-short-caption">A YouTube Short of the same story. <a href="https://www.youtube.com/@IPvSean/shorts">Subscribe @IPvSean</a></p>
 </div>
 </div>
 
