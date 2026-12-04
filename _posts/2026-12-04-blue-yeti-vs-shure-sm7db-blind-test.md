@@ -113,6 +113,8 @@ If you want to try this yourself before reading the results, here are three of t
 
 ### Round 2: Frodo vs. Bilbo
 
+This is the round where the SM7dB had bass roll-off turned off.
+
 <div class="mic-ab">
   <div class="mic-ab-card">
     <strong>Frodo</strong>
@@ -126,7 +128,7 @@ If you want to try this yourself before reading the results, here are three of t
 
 ### Round 3: SEALs vs. Delta Force
 
-This is the round where I also changed the SM7dB bass response. SEALs is the corrected take.
+SEALs is the corrected take after I accidentally uploaded the same file twice once.
 
 <div class="mic-ab">
   <div class="mic-ab-card">
@@ -175,19 +177,15 @@ Those are listening impressions, not lab results. The useful part is the consist
 
 I did not simply test one SM7dB configuration and quit.
 
-For the SEALs vs. Delta Force comparison in particular, I changed the bass response. I disabled the bass roll-off and returned the SM7dB's low-frequency response to flat / full. The question was straightforward: if I kept more bass and low-mid information, would my voice sound richer enough for the SM7dB to win?
+For the Frodo vs. Bilbo comparison in particular, I changed the bass response. I disabled the bass roll-off and returned the SM7dB's low-frequency response to flat / full. The question was straightforward: if I kept more bass and low-mid information, would my voice sound richer enough for the SM7dB to win?
 
-This was also the comparison involving a corrected MP4 versus M4A pair.
+It did not. GPT-5.6 Sol still preferred Frodo, which later turned out to be the Yeti. A co-worker listening blind over Slack landed in the same place:
 
-There was an invalid SEALs vs. Delta Force attempt first. I accidentally supplied the same audio twice. ChatGPT correctly detected that the two recordings were identical, so that comparison was discarded. It does not count.
+![Slack message preferring Frodo over Bilbo, with the reveal that Frodo was the Yeti and the Shure had bass roll-off off](/assets/images/mic-test-slack-frodo-bilbo.png)
 
-After I supplied the correct SEALs recording and ran the blind comparison again, GPT-5.6 Sol still preferred the Blue Yeti.
+There was also an invalid SEALs vs. Delta Force attempt where I accidentally supplied the same audio twice. ChatGPT correctly detected that the two recordings were identical, so that comparison was discarded. It does not count. After I supplied the correct SEALs recording and ran the blind comparison again, GPT-5.6 Sol still preferred the Blue Yeti.
 
-Other switch-setting experiments happened during the testing as well, including the Frodo / Bilbo comparison. I am not going to invent exact switch configurations for every individual test. The important point is that I experimented with the SM7dB's frequency-response controls, including specifically restoring the full bass response for SEALs vs. Delta Force, and the overall blind preference did not change.
-
-I also sent the Frodo / Bilbo pair to a co-worker over Slack without telling him which was which. He did not need a long analysis:
-
-![Slack message preferring Frodo over Bilbo, with the reveal that Frodo was the Yeti](/assets/images/mic-test-slack-frodo-bilbo.png)
+I am not going to invent an exact switch configuration for SEALs vs. Delta Force. I do not remember with confidence which SM7dB EQ switches were set for that round. What I do know is that I experimented with the frequency-response controls across the testing, including specifically turning bass roll-off off for Frodo vs. Bilbo, and the overall blind preference still favored the Yeti.
 
 ## Why the Yeti may suit my voice better
 
