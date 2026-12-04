@@ -98,9 +98,24 @@ Only after a preference was chosen did I reveal which recording came from which 
 
 ## Play along
 
-If you want to try this yourself before reading the results, here are three of the blind pairs. Pick which sample you prefer in each round. Microphone identities are at the bottom of the post.
+If you want to try this yourself before reading the results, here are four of the blind pairs. Pick which sample you prefer in each round. Microphone identities are at the bottom of the post.
 
-### Round 1: Mic 1 vs. Mic 2
+### Round 1: Mic 1 vs. Mic 2 (take 1)
+
+<div class="mic-ab">
+  <div class="mic-ab-card">
+    <strong>Mic 1</strong>
+    <audio controls preload="metadata" src="/assets/audio/mic-test/mic1-test1.m4a">Your browser does not support the audio element.</audio>
+  </div>
+  <div class="mic-ab-card">
+    <strong>Mic 2</strong>
+    <audio controls preload="metadata" src="/assets/audio/mic-test/mic2-test1.m4a">Your browser does not support the audio element.</audio>
+  </div>
+</div>
+
+### Round 2: Mic 1 vs. Mic 2 (take 2)
+
+Same labels, different script reading. This is also the pair Muse analyzed.
 
 <div class="mic-ab">
   <div class="mic-ab-card">
@@ -113,7 +128,7 @@ If you want to try this yourself before reading the results, here are three of t
   </div>
 </div>
 
-### Round 2: Frodo vs. Bilbo
+### Round 3: Frodo vs. Bilbo
 
 This is the round where the SM7dB had bass roll-off turned off.
 
@@ -128,7 +143,7 @@ This is the round where the SM7dB had bass roll-off turned off.
   </div>
 </div>
 
-### Round 3: SEALs vs. Delta Force
+### Round 4: SEALs vs. Delta Force
 
 SEALs is the corrected take after I accidentally uploaded the same file twice once.
 
