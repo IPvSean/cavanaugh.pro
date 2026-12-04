@@ -201,9 +201,10 @@ Those four play-along rounds are the four valid blind comparisons. Across all of
 
 Co-workers listening over Slack landed in the same place. One of them did not need a long write-up. Frodo won "by a mile."
 
-<p class="mic-verdict">ChatGPT preferred the Yeti. The Slack listeners preferred the Yeti. I preferred the Yeti. Muse preferred the Shure.</p>
-
-That last clause is coming. First, the part that made the experiment interesting.
+<div class="mic-verdict">
+  <p>ChatGPT preferred the Yeti. The Slack listeners preferred the Yeti. I preferred the Yeti. Muse preferred the Shure.</p>
+  <p class="mic-verdict-note">More on Muse below.</p>
+</div>
 
 In an early test, ChatGPT selected one sample as sounding fuller, smoother, more controlled, and more polished. Then it guessed that the preferred recording was probably the SM7dB.
 
