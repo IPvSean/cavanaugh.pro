@@ -689,9 +689,44 @@ p {
 }
 
 .video-embed-short {
-  max-width: 360px;
-  margin: var(--space-xl) auto;
+  width: 100%;
   padding-bottom: 177.78%;
+}
+
+.post-with-short {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: var(--space-xl);
+  align-items: start;
+  margin: 0 0 var(--space-2xl);
+}
+
+.post-with-short-copy > *:last-child {
+  margin-bottom: 0;
+}
+
+.post-with-short-media {
+  position: sticky;
+  top: calc(var(--space-2xl) + 3rem);
+}
+
+.post-with-short-caption {
+  margin: var(--space-sm) 0 0;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .post-with-short {
+    grid-template-columns: 1fr;
+  }
+
+  .post-with-short-media {
+    position: static;
+    max-width: 240px;
+    margin: 0 auto;
+  }
 }
 
 .keynote-info h2 {

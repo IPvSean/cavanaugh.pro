@@ -6,6 +6,9 @@ subtitle: "Four A/B tests, zero Shure wins, and why I am not ready to declare a 
 tags: [audio, microphones, content-creation, experiment]
 ---
 
+<div class="post-with-short">
+<div class="post-with-short-copy" markdown="1">
+
 I already owned a Blue Yeti USB microphone. It cost under $200. It had been good enough for technical videos, demos, meetings, and voiceover work for a long time.
 
 Then I decided I wanted "better audio."
@@ -22,10 +25,15 @@ I expected an obvious upgrade.
 
 That is not what happened.
 
-I also recorded a quick Short while I was still sitting with the two microphones on the desk:
+I also recorded a quick Short while I was still sitting with the two microphones on the desk.
 
-<div class="video-embed video-embed-short">
-  <iframe src="https://www.youtube.com/embed/v99ISXD29CM" title="Blue Yeti vs Shure SM7dB blind test Short" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+<div class="post-with-short-media">
+  <div class="video-embed video-embed-short">
+    <iframe src="https://www.youtube.com/embed/v99ISXD29CM" title="Blue Yeti vs Shure SM7dB blind test Short" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <p class="post-with-short-caption">Desk-side version of the story</p>
+</div>
 </div>
 
 ## The first disappointment
