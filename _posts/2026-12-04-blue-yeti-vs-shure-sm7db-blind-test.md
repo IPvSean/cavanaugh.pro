@@ -19,13 +19,11 @@ So I bought the setup that every content-creator thread seems to recommend event
 - Motu M2 2x2 USB-C Audio Interface with XLR-XLR Cable Bundle, $214.95 including tax
 - [Heavy Duty Desk Mic Stand](https://a.co/d/0eFJmL8B) for the SM7dB, $51.57 including tax, because the Shure does not come with a stand
 
-That is about $760 after tax for the new chain, versus the much cheaper USB condenser already sitting on my desk.
+That is about $760 after tax for the new setup, versus the much cheaper USB condenser already sitting on my desk.
 
 I expected an obvious upgrade.
 
 That is not what happened.
-
-I also recorded a quick Short while I was still sitting with the two microphones on the desk.
 
 </div>
 <div class="post-with-short-media">
@@ -38,7 +36,7 @@ I also recorded a quick Short while I was still sitting with the two microphones
 
 ## The first disappointment
 
-My first comparison was over Google Meet. I switched between the Yeti and the SM7dB while talking with my boss and asked what he heard.
+My first comparison was over Google Meet. I switched between the Yeti and the SM7dB while talking with a co-worker and asked what he heard.
 
 He could barely tell a difference.
 
@@ -186,6 +184,10 @@ There was an invalid SEALs vs. Delta Force attempt first. I accidentally supplie
 After I supplied the correct SEALs recording and ran the blind comparison again, GPT-5.6 Sol still preferred the Blue Yeti.
 
 Other switch-setting experiments happened during the testing as well, including the Frodo / Bilbo comparison. I am not going to invent exact switch configurations for every individual test. The important point is that I experimented with the SM7dB's frequency-response controls, including specifically restoring the full bass response for SEALs vs. Delta Force, and the overall blind preference did not change.
+
+I also sent the Frodo / Bilbo pair to a co-worker over Slack without telling him which was which. He did not need a long analysis:
+
+![Slack message preferring Frodo over Bilbo, with the reveal that Frodo was the Yeti](/assets/images/mic-test-slack-frodo-bilbo.png)
 
 ## Why the Yeti may suit my voice better
 
