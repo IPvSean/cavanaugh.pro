@@ -56,21 +56,30 @@ I enabled 48V phantom power on the MOTU so the SM7dB's internal active preamp ha
 
 ![Desk recording position with the Shure SM7dB on a boom arm and the Blue Yeti beside it](/assets/images/sm7db-yeti-desk-setup.jpg)
 
-The SM7dB has physical switches on the rear panel. In the tables below, **up** and **down** mean the switch position as seen with the logo readable, matching this photo. I am not using "on/off," because that was too easy to misread.
+The SM7dB has physical switches on the rear panel. In the tables below, **up**, **down**, **left**, and **right** mean the switch position as seen with the logo readable, matching the photo. I am not using bare "on/off," because that was too easy to misread.
+
+### What the SM7dB toggles do
+
+Per [Shure's SM7dB documentation](https://www.shure.com/en-US/products/microphones/sm7db):
+
+- **Top left = bass roll-off.** Up / flat keeps the full low end. Down cuts some bass and rumble. Shure notes this can help reduce HVAC, traffic, and similar low-frequency noise.
+- **Top right = presence boost.** Down / flat is the normal response. Up adds some upper-mid presence, which can make speech sound brighter and clearer.
+- **Bottom left = preamp / bypass.** Right, toward "preamp," activates the SM7dB's built-in preamp. Left is bypass.
+- **Bottom right = +18 / +28 dB.** This sets how much clean gain the built-in preamp adds. Shure recommends **+28 dB** for podcasting and quiet spoken vocals, and **+18 dB** for louder voices or sources.
 
 <img class="post-img-narrow" src="/assets/images/shure-sm7db-controls.jpg" alt="Shure SM7dB rear controls showing bass switch down, presence switch up, preamp engaged at +28 dB">
 
 That photo is the Round 5 Shure configuration:
 
-| Switch | Position |
-| --- | --- |
-| Top left (bass roll-off / low-frequency cut) | Down |
-| Top right (presence boost) | Up |
-| Preamp / bypass | Right (preamp engaged) |
-| Preamp gain | +28 dB |
-| 48V phantom power on the MOTU | On |
+| Switch | Position | Effect |
+| --- | --- | --- |
+| Top left (bass roll-off) | Down | Cuts some bass / rumble |
+| Top right (presence boost) | Up | Adds upper-mid presence |
+| Bottom left (preamp / bypass) | Right | Built-in preamp engaged |
+| Bottom right (preamp gain) | +28 dB | Higher clean gain for quiet speech |
+| 48V phantom power on the MOTU | On | Powers the SM7dB active preamp |
 
-Rounds 1 and 2 used bass up / presence up. Rounds 3, 4, and 5 used bass down for flat / full bass. Where presence and preamp gain were logged, presence was up and the preamp stayed right at +28 dB. Per-round tables are under each play-along reveal.
+Rounds 1 and 2 used bass up (full low end) and presence up. Rounds 3 and 4 used bass up / flat again on purpose, to see whether keeping more low end would make the Shure sound richer. Round 5 used bass down. Where presence and preamp gain were logged, presence was up and the preamp stayed right at +28 dB. Per-round tables are under each play-along reveal.
 
 I recorded inbound audio with Camtasia. No special audio-enhancement processing was the point of the experiment. Camtasia was just the capture path for both microphones. For the MOTU M2 path, macOS Audio MIDI Setup showed the interface running at 48,000 Hz with 2-channel 24-bit integer audio:
 
@@ -114,13 +123,13 @@ The labels stayed disguised: Mic 1 vs. Mic 2, Mic A vs. Mic B, Frodo vs. Bilbo, 
 - **Mic 1:** Shure SM7dB
 - **Mic 2:** Blue Yeti
 
-| Switch | Position |
-| --- | --- |
-| Top left (bass roll-off / low-frequency cut) | Up |
-| Top right (presence boost) | Up |
-| Preamp / bypass | Right (preamp engaged) |
-| Preamp gain | +28 dB (right) |
-| 48V phantom power on the MOTU | On |
+| Switch | Position | Effect |
+| --- | --- | --- |
+| Top left (bass roll-off) | Up | Flat / full low end |
+| Top right (presence boost) | Up | Adds upper-mid presence |
+| Bottom left (preamp / bypass) | Right | Built-in preamp engaged |
+| Bottom right (preamp gain) | +28 dB | Higher clean gain for quiet speech |
+| 48V phantom power on the MOTU | On | Powers the SM7dB active preamp |
 
 </div>
 </details>
@@ -147,20 +156,20 @@ Same labels, different script reading. This is also the pair Muse analyzed.
 - **Mic 1:** Shure SM7dB
 - **Mic 2:** Blue Yeti
 
-| Switch | Position |
-| --- | --- |
-| Top left (bass roll-off / low-frequency cut) | Up |
-| Top right (presence boost) | Up |
-| Preamp / bypass | Right (preamp engaged) |
-| Preamp gain | +28 dB (right) |
-| 48V phantom power on the MOTU | On |
+| Switch | Position | Effect |
+| --- | --- | --- |
+| Top left (bass roll-off) | Up | Flat / full low end |
+| Top right (presence boost) | Up | Adds upper-mid presence |
+| Bottom left (preamp / bypass) | Right | Built-in preamp engaged |
+| Bottom right (preamp gain) | +28 dB | Higher clean gain for quiet speech |
+| 48V phantom power on the MOTU | On | Powers the SM7dB active preamp |
 
 </div>
 </details>
 
 ### Round 3: Frodo vs. Bilbo
 
-This is the round where I moved the SM7dB bass switch down for flat / full bass.
+This is the round where I kept the SM7dB bass switch up / flat on purpose, to see whether keeping more low end would make the Shure sound richer.
 
 <div class="mic-ab">
   <div class="mic-ab-card">
@@ -180,20 +189,20 @@ This is the round where I moved the SM7dB bass switch down for flat / full bass.
 - **Frodo:** Blue Yeti
 - **Bilbo:** Shure SM7dB
 
-| Switch | Position |
-| --- | --- |
-| Top left (bass roll-off / low-frequency cut) | Down |
-| Top right (presence boost) | Up |
-| Preamp / bypass | Right (preamp engaged) |
-| Preamp gain | +28 dB (right) |
-| 48V phantom power on the MOTU | On |
+| Switch | Position | Effect |
+| --- | --- | --- |
+| Top left (bass roll-off) | Up | Flat / full low end |
+| Top right (presence boost) | Up | Adds upper-mid presence |
+| Bottom left (preamp / bypass) | Right | Built-in preamp engaged |
+| Bottom right (preamp gain) | +28 dB | Higher clean gain for quiet speech |
+| 48V phantom power on the MOTU | On | Powers the SM7dB active preamp |
 
 </div>
 </details>
 
 ### Round 4: SEALs vs. Delta Force
 
-SEALs is the corrected take after I accidentally uploaded the same file twice once. Like Round 3, this was another try with the SM7dB bass roll-off off, to see whether keeping more low end would make the Shure sound richer.
+SEALs is the corrected take after I accidentally uploaded the same file twice once. Like Round 3, this was another try with bass roll-off off / flat, to see whether keeping more low end would make the Shure sound richer.
 
 <div class="mic-ab">
   <div class="mic-ab-card">
@@ -213,20 +222,20 @@ SEALs is the corrected take after I accidentally uploaded the same file twice on
 - **SEALs:** Blue Yeti
 - **Delta Force:** Shure SM7dB
 
-| Switch | Position |
-| --- | --- |
-| Top left (bass roll-off / low-frequency cut) | Down (off / flat / full bass) |
-| Top right (presence boost) | Not logged |
-| Preamp / bypass | Right (preamp engaged) |
-| Preamp gain | Not re-logged |
-| 48V phantom power on the MOTU | On |
+| Switch | Position | Effect |
+| --- | --- | --- |
+| Top left (bass roll-off) | Up | Flat / full low end |
+| Top right (presence boost) | Not logged | — |
+| Bottom left (preamp / bypass) | Right | Built-in preamp engaged |
+| Bottom right (preamp gain) | Not re-logged | — |
+| 48V phantom power on the MOTU | On | Powers the SM7dB active preamp |
 
 </div>
 </details>
 
 ### Round 5: Cedar vs. Oak
 
-A later take with photographed SM7dB switch positions.
+A later take with photographed SM7dB switch positions. This is the one with bass roll-off down.
 
 <div class="mic-ab">
   <div class="mic-ab-card">
@@ -246,13 +255,13 @@ A later take with photographed SM7dB switch positions.
 - **Cedar:** Shure SM7dB
 - **Oak:** Blue Yeti
 
-| Switch | Position |
-| --- | --- |
-| Top left (bass roll-off / low-frequency cut) | Down |
-| Top right (presence boost) | Up |
-| Preamp / bypass | Right (preamp engaged) |
-| Preamp gain | +28 dB |
-| 48V phantom power on the MOTU | On |
+| Switch | Position | Effect |
+| --- | --- | --- |
+| Top left (bass roll-off) | Down | Cuts some bass / rumble |
+| Top right (presence boost) | Up | Adds upper-mid presence |
+| Bottom left (preamp / bypass) | Right | Built-in preamp engaged |
+| Bottom right (preamp gain) | +28 dB | Higher clean gain for quiet speech |
+| 48V phantom power on the MOTU | On | Powers the SM7dB active preamp |
 
 </div>
 </details>
@@ -278,11 +287,11 @@ It was wrong. The recording it preferred was the Blue Yeti.
 
 Expectation favored the expensive Shure. Blind preference favored the Yeti. When GPT-5.6 Sol described the sample that later turned out to be the Yeti, it used language like more open, clearer, more natural, better articulation, fuller or more pleasing on my particular voice. Those are listening impressions, not lab results. The useful part is the consistency.
 
-Changing the SM7dB EQ did not flip it. For Frodo vs. Bilbo I put the top-left bass switch down for flat / full bass. GPT-5.6 Sol still preferred Frodo, which was the Yeti. A co-worker listening blind over Slack landed in the same place:
+Changing the SM7dB EQ story did not flip it. For Frodo vs. Bilbo I kept bass roll-off up / flat for full low end. GPT-5.6 Sol still preferred Frodo, which was the Yeti. A co-worker listening blind over Slack landed in the same place:
 
 ![Slack message preferring Frodo over Bilbo, with the reveal that Frodo was the Yeti and the Shure had bass roll-off off](/assets/images/mic-test-slack-frodo-bilbo.png)
 
-There was also an invalid SEALs vs. Delta Force attempt where I accidentally supplied the same audio twice. ChatGPT correctly detected the duplicates, so that comparison was discarded. After I supplied the correct SEALs recording, it still preferred the Yeti. For that corrected Round 4, the SM7dB bass roll-off was down / off again for flat / full bass, with the internal preamp engaged and 48V phantom on. Presence and exact preamp gain were not re-logged. The ChatGPT / Slack preference on Rounds 1 through 4 still favored the Yeti.
+There was also an invalid SEALs vs. Delta Force attempt where I accidentally supplied the same audio twice. ChatGPT correctly detected the duplicates, so that comparison was discarded. After I supplied the correct SEALs recording, it still preferred the Yeti. For that corrected Round 4, bass was up / flat again, with the internal preamp engaged and 48V phantom on. Presence and exact preamp gain were not re-logged. The ChatGPT / Slack preference on Rounds 1 through 4 still favored the Yeti.
 
 ## But the measurements told a different story
 
