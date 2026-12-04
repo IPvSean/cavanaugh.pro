@@ -54,6 +54,8 @@ The SM7dB went into input 1 of the MOTU M2 over XLR.
 
 I enabled 48V phantom power on the MOTU so the SM7dB's internal active preamp had power. The SM7dB's internal preamp was enabled, not bypassed. I spoke into the correct end of the microphone, through the large foam windscreen, about 3 to 4 inches from my mouth. The Blue Yeti was in cardioid mode from the same position. Gain on the MOTU was set to a reasonable recording level without intentional clipping.
 
+![Desk recording position with the Shure SM7dB on a boom arm and the Blue Yeti beside it](/assets/images/sm7db-yeti-desk-setup.jpg)
+
 For most of the testing I used this SM7dB configuration:
 
 ![Shure SM7dB rear controls: EQ switches, preamp engaged at +28 dB](/assets/images/shure-sm7db-controls.jpg)
