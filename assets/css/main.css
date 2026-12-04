@@ -717,6 +717,16 @@ p {
   text-align: center;
 }
 
+.post-with-short-caption a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.post-with-short-caption a:hover {
+  color: var(--color-accent-hover);
+}
+
 @media (max-width: 800px) {
   .post-with-short {
     grid-template-columns: 1fr;
