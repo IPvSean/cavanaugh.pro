@@ -56,11 +56,13 @@ I enabled 48V phantom power on the MOTU so the SM7dB's internal active preamp ha
 
 For most of the testing I used this SM7dB configuration:
 
+![Shure SM7dB rear controls: EQ switches, preamp engaged at +28 dB](/assets/images/shure-sm7db-controls.jpg)
+
 <div class="mic-settings" markdown="1">
 
 - **Bass roll-off / low-frequency cut:** ON
 - **Presence boost:** ON
-- **Internal preamp:** ON
+- **Internal preamp:** ON at +28 dB, not bypassed
 - **48V phantom power on the MOTU:** ON
 
 </div>
