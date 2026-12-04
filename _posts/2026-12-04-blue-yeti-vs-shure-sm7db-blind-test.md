@@ -2,7 +2,7 @@
 layout: post
 title: "I Spent $760 on a New Microphone Setup. Blind Listeners Kept Choosing My Blue Yeti."
 date: 2026-12-04
-subtitle: "Humans and ChatGPT kept picking the Yeti. Muse picked the Shure. That made it more interesting."
+subtitle: "My co-workers and ChatGPT kept picking the Yeti. Audio analysis picked the Shure."
 tags: [audio, microphones, content-creation, experiment]
 ---
 
@@ -21,9 +21,9 @@ So I bought the setup that every content-creator thread seems to recommend event
 
 That is about $760 after tax for the new setup, versus the much cheaper USB condenser already sitting on my desk.
 
-I expected an obvious upgrade.
+I expected an obvious upgrade. That is not what happened.
 
-That is not what happened.
+The weirdest part was not that ChatGPT picked the Yeti. It described why it preferred one recording, assumed that recording must be the Shure, and was wrong.
 
 </div>
 <div class="post-with-short-media">
@@ -40,7 +40,7 @@ My first comparison was over Google Meet. I switched between the Yeti and the SM
 
 He could barely tell a difference.
 
-That surprised me, but it also felt incomplete. Meet is doing all kinds of processing and compression. If two microphones get squeezed through the same conference-call sausage factory, of course they might start sounding similar. Meet was not a fair test.
+That surprised me, but it also felt incomplete. Meet can apply processing and encodes the audio for a call, so I did not consider it a useful environment for judging subtle microphone differences.
 
 So I moved to local recordings.
 
@@ -52,7 +52,7 @@ The interface was the Motu M2 2x2 USB-C Audio Interface with XLR-XLR Cable Bundl
 
 The SM7dB went into input 1 of the MOTU M2 over XLR.
 
-I enabled 48V phantom power on the MOTU so the SM7dB's internal active preamp had power. The SM7dB's internal preamp was enabled, not bypassed. I spoke into the correct end of the microphone, through the large foam windscreen. Gain on the MOTU was set to a reasonable recording level without intentional clipping.
+I enabled 48V phantom power on the MOTU so the SM7dB's internal active preamp had power. The SM7dB's internal preamp was enabled, not bypassed. I spoke into the correct end of the microphone, through the large foam windscreen, about 3 to 4 inches from my mouth. The Blue Yeti was in cardioid mode from the same position. Gain on the MOTU was set to a reasonable recording level without intentional clipping.
 
 For most of the testing I used this SM7dB configuration:
 
@@ -67,42 +67,31 @@ For most of the testing I used this SM7dB configuration:
 
 </div>
 
-The SM7dB sounded darker than the Yeti on my voice, so the idea was to cut some low-frequency / proximity buildup and add a little upper-mid presence and intelligibility.
+The SM7dB sounded darker than the Yeti on my voice, so the idea was to cut some low-frequency / proximity buildup and add a little upper-mid presence. I also experimented with the EQ controls on purpose, including turning bass roll-off off for one round, because I did not want the whole experiment to amount to "I accidentally used the wrong Shure voicing."
 
-I did not stop at one switch setting, though. I experimented with the EQ controls on purpose, because I did not want the whole experiment to amount to "I accidentally used the wrong Shure voicing."
-
-## How the blind tests worked
-
-I recorded both microphones in the same office, from the same position, about 3 to 4 inches from my mouth. The Blue Yeti was in cardioid mode. The spoken material was the same kind of technical narration I actually record for work: cloud provisioning, automation workflows, Git, job templates, inventory, networking, Kubernetes, and similar topics. Each take was a separate script reading rather than a live A/B switch mid-sentence, so delivery varied a little from take to take, as it would in real work.
-
-I recorded inbound audio with Camtasia. No special audio-enhancement processing was the point of the experiment. Camtasia was just the capture path for both microphones.
-
-For the MOTU M2 path, macOS Audio MIDI Setup showed the interface running at 48,000 Hz with 2-channel 24-bit integer audio:
+I recorded inbound audio with Camtasia. No special audio-enhancement processing was the point of the experiment. Camtasia was just the capture path for both microphones. For the MOTU M2 path, macOS Audio MIDI Setup showed the interface running at 48,000 Hz with 2-channel 24-bit integer audio:
 
 ![MOTU M2 in Audio MIDI Setup at 48,000 Hz, 2 ch 24-bit Integer](/assets/images/motu-m2-audio-midi-setup.png)
 
-Then I asked more than one kind of listener to compare them.
+The spoken material was the same kind of technical narration I actually record for work. Each take was a separate script reading rather than a live A/B switch mid-sentence, so delivery varied a little from take to take.
 
-ChatGPT, running GPT-5.6 Sol, got the files as a subjective blind listener. I treated it as someone choosing which take sounded better, not as laboratory audio-analysis equipment.
+Then I asked more than one kind of listener to compare them blind:
 
-I also sent pairs to co-workers over Slack without telling them which microphone was which.
+- ChatGPT, running GPT-5.6 Sol, as a subjective listener choosing which take sounded better
+- Co-workers over Slack, without telling them which microphone was which
+- Muse, which also looked at spectrum and noise measurements
 
-And I ran the Mic 1 vs. Mic 2 pair through Muse, which went further and looked at spectrum and noise measurements in addition to preference.
-
-The labels stayed disguised either way:
-
-- Mic 1 vs. Mic 2
-- Mic A vs. Mic B
-- Frodo vs. Bilbo
-- SEALs vs. Delta Force
-
-Only after a preference was chosen did I reveal which recording came from which microphone.
+The labels stayed disguised: Mic 1 vs. Mic 2, Mic A vs. Mic B, Frodo vs. Bilbo, SEALs vs. Delta Force. Identities came only after a preference was chosen.
 
 ## Play along
 
-If you want to try this yourself before reading the results, here are four of the blind pairs. Pick which sample you prefer in each round. Microphone identities are at the bottom of the post.
+<div class="mic-play-prompt" markdown="1">
 
-### Round 1: Mic 1 vs. Mic 2 (take 1)
+**Don't scroll to the results yet.** Put on headphones, listen to all four pairs, and write down your picks. Microphone identities stay hidden until you reveal them.
+
+</div>
+
+### Round 1: Mic 1 vs. Mic 2, Take A
 
 <div class="mic-ab">
   <div class="mic-ab-card">
@@ -115,7 +104,7 @@ If you want to try this yourself before reading the results, here are four of th
   </div>
 </div>
 
-### Round 2: Mic 1 vs. Mic 2 (take 2)
+### Round 2: Mic 1 vs. Mic 2, Take B
 
 Same labels, different script reading. This is also the pair Muse analyzed.
 
@@ -160,55 +149,37 @@ SEALs is the corrected take after I accidentally uploaded the same file twice on
   </div>
 </div>
 
-Write down your picks, then keep reading.
+<details class="mic-reveal">
+<summary>Reveal results</summary>
+<div class="mic-reveal-body" markdown="1">
 
-## Most listeners picked the Yeti
+## ChatGPT went 4 for 4 for the Yeti
 
-Across four valid blind comparisons, GPT-5.6 Sol independently selected the Blue Yeti every time.
+Those four play-along rounds are the four valid blind comparisons. Across all of them, GPT-5.6 Sol independently selected the Blue Yeti.
 
 Co-workers listening over Slack landed in the same place. One of them did not need a long write-up. Frodo won "by a mile."
 
-That gets more interesting once you know what ChatGPT expected.
+<p class="mic-verdict">ChatGPT preferred the Yeti. The Slack listeners preferred the Yeti. I preferred the Yeti. Muse preferred the Shure.</p>
 
-In an early test, it selected one sample as sounding fuller, smoother, more controlled, and more polished. Then it guessed that the preferred recording was probably the SM7dB.
+That last clause is coming. First, the part that made the experiment interesting.
 
-It was wrong.
+In an early test, ChatGPT selected one sample as sounding fuller, smoother, more controlled, and more polished. Then it guessed that the preferred recording was probably the SM7dB.
 
-When I revealed the identities, the recording it preferred was the Blue Yeti.
+It was wrong. The recording it preferred was the Blue Yeti.
 
-That was the moment the experiment stopped being a boring "new gear is better" story. The expectation favored the expensive Shure. The blind preference, for ChatGPT and for the humans in Slack, favored the Yeti.
+Expectation favored the expensive Shure. Blind preference favored the Yeti. When GPT-5.6 Sol described the sample that later turned out to be the Yeti, it used language like more open, clearer, more natural, better articulation, fuller or more pleasing on my particular voice. Those are listening impressions, not lab results. The useful part is the consistency.
 
-When GPT-5.6 Sol described the sample that later turned out to be the Yeti, it used subjective language like:
-
-- more open
-- clearer
-- more natural
-- better articulation
-- fuller or more pleasing on my particular voice
-
-Those are listening impressions, not lab results. The useful part is the consistency among those listeners.
-
-## Changing the SM7dB EQ did not flip the result
-
-I did not simply test one SM7dB configuration and quit.
-
-For the Frodo vs. Bilbo comparison in particular, I changed the bass response. I disabled the bass roll-off and returned the SM7dB's low-frequency response to flat / full. The question was straightforward: if I kept more bass and low-mid information, would my voice sound richer enough for the SM7dB to win?
-
-It did not. GPT-5.6 Sol still preferred Frodo, which later turned out to be the Yeti. A co-worker listening blind over Slack landed in the same place:
+Changing the SM7dB EQ did not flip it. For Frodo vs. Bilbo I disabled bass roll-off and returned the SM7dB's low-frequency response to flat / full. GPT-5.6 Sol still preferred Frodo, which was the Yeti. A co-worker listening blind over Slack landed in the same place:
 
 ![Slack message preferring Frodo over Bilbo, with the reveal that Frodo was the Yeti and the Shure had bass roll-off off](/assets/images/mic-test-slack-frodo-bilbo.png)
 
-There was also an invalid SEALs vs. Delta Force attempt where I accidentally supplied the same audio twice. ChatGPT correctly detected that the two recordings were identical, so that comparison was discarded. It does not count. After I supplied the correct SEALs recording and ran the blind comparison again, GPT-5.6 Sol still preferred the Blue Yeti.
+There was also an invalid SEALs vs. Delta Force attempt where I accidentally supplied the same audio twice. ChatGPT correctly detected the duplicates, so that comparison was discarded. After I supplied the correct SEALs recording, it still preferred the Yeti. I do not remember with confidence every SM7dB EQ switch for SEALs vs. Delta Force. I do know I experimented across the testing, including specifically turning bass roll-off off for Frodo vs. Bilbo, and the ChatGPT / Slack preference still favored the Yeti.
 
-I am not going to invent an exact switch configuration for SEALs vs. Delta Force. I do not remember with confidence which SM7dB EQ switches were set for that round. What I do know is that I experimented with the frequency-response controls across the testing, including specifically turning bass roll-off off for Frodo vs. Bilbo, and the ChatGPT / Slack preference still favored the Yeti.
-
-## The counter-example: Muse preferred Mic 1
+## But the measurements told a different story
 
 Not everyone agreed.
 
-I also had Muse analyze the Mic 1 vs. Mic 2 test2 takes. Muse preferred Mic 1, and said it was not especially close on the measurements.
-
-According to that analysis:
+I also had Muse analyze the Mic 1 vs. Mic 2 Take B recordings. Muse preferred Mic 1, and said it was not especially close on the measurements.
 
 | Measurement | Mic 1 | Mic 2 |
 | --- | --- | --- |
@@ -219,97 +190,44 @@ According to that analysis:
 
 Levels were basically the same. Neither take clipped.
 
-Muse's read was tonal as much as technical. Mic 2 sounded warmer and boomier, with more low-end rumble. Mic 1 sounded flatter through the mids with more presence, which is where speech clarity lives. Muse also flagged a caveat I care about: the takes were recorded separately, so some of Mic 2's extra low end could have been proximity effect if that microphone ended up closer to my mouth.
+Muse's read was tonal as much as technical. Mic 2 sounded warmer and boomier, with more low-end rumble. Mic 1 sounded flatter through the mids with more presence, which is where speech clarity lives. Muse also flagged a caveat: the takes were recorded separately, so some of Mic 2's extra low end could have been proximity effect if that microphone ended up closer to my mouth.
 
 When I revealed the identities, Mic 1 was the Shure SM7dB and Mic 2 was the Blue Yeti.
 
-That made Muse the outlier. ChatGPT preferred the Yeti. The Slack listeners preferred the Yeti. I preferred the Yeti. Muse preferred the Shure.
+That is the intellectual heart of this experiment. Preferred sound and technically cleaner recording were not the same vote. The Yeti sounds warmer and fuller, and a lot of ears hear that as better right away. Muse weighted noise floor and low-end rumble more heavily, and on those measures the SM7dB won.
 
-Muse's explanation for the split was useful. The Yeti sounds warmer and fuller, and a lot of ears hear that as better right away. Muse weighted noise floor and low-end rumble more heavily, and on those measures the SM7dB won. If the Yeti sounds better to me and to the other listeners, that is still the answer that matters for my use case. But Muse is a good reminder that "preferred" and "cleaner on paper" are not always the same vote.
+## One hypothesis, and what would test it
 
-## Why the Yeti may still suit my voice better
+This does not establish that the Blue Yeti is technically superior to the Shure SM7dB. The SM7dB still has real advantages: room rejection, close-mic behavior, XLR connectivity, rugged construction, a built-in active preamp, and suitability for noisier environments. The MOTU M2 did not look like an obvious weak link either. I did not hear obvious clipping, distortion, or excessive preamp noise that explained the result.
 
-This does not establish that the Blue Yeti is technically superior to the Shure SM7dB.
+One hypothesis is that I prefer the condenser presentation on my voice. The Yeti is a condenser. The SM7dB is a dynamic broadcast microphone with a darker, more controlled presentation. I have not established that condenser-vs-dynamic is the reason. That is actually what makes a follow-up useful.
 
-The SM7dB has real advantages:
+I am considering returning the SM7dB. Before I do, Muse had two practical suggestions:
 
-- strong rejection of unwanted room / background sound
-- predictable close-mic behavior
-- professional XLR connectivity
-- rugged construction
-- built-in active preamp
-- suitability for broadcast and untreated or noisy environments
+1. Try one more SM7dB take really close, about two inches, slightly off axis. The SM7 can sound thin and dull from even a few inches too far.
+2. If I keep testing XLR at all, try one condenser rather than another dynamic. A microphone such as the RØDE NT1 is one possible candidate.
 
-The MOTU M2 also did not look like an obvious weak link. I did not hear obvious clipping, distortion, or excessive preamp noise that explained the result.
+Testing an XLR condenser against the Yeti would tell me whether the condenser presentation is actually what I prefer, or whether the Yeti just happens to suit my voice and room. If an XLR condenser consistently wins, the SM7dB may simply have been the wrong microphone for me. If the Yeti wins again, I will probably return the MOTU as well.
 
-The simpler explanation may just be tonal match.
+## The short version
 
-The Yeti is a condenser. The SM7dB is a dynamic broadcast microphone with a darker, more controlled presentation. On my voice, in my office, without substantial post-processing, the Yeti's warmer character may simply win quick blind listens. Muse's read lines up with that: warmth wins a lot of first impressions, while the SM7dB looks better if you prioritize noise rejection and low-end control.
+This was not a scientific microphone shootout. One speaker, one office, a mix of ChatGPT, Slack co-workers, and Muse, and more than one SM7dB EQ setting. The conclusion is not "the Blue Yeti is better than the Shure SM7dB."
 
-A darker, tighter broadcast sound may be excellent for many people and still not be the best match for the narration, meetings, and demos I actually record.
+The useful conclusion is narrower: in my actual recording environment, with my voice, most blind listeners preferred the microphone I already owned. Muse preferred the Shure when it weighted noise floor and low-end rumble more heavily. Preferred and cleaner on paper are not always the same thing.
 
-## What this does and does not prove
-
-This was not a scientific microphone shootout.
-
-There was one speaker: me.
-There was one real-world recording environment: my office.
-The listeners were a mix of ChatGPT, Slack co-workers, and Muse.
-I also experimented with microphone settings rather than locking one laboratory-controlled SM7dB configuration across every comparison.
-
-So the conclusion is not:
-
-"The Blue Yeti is better than the Shure SM7dB."
-
-The useful conclusion is narrower:
-
-In my actual recording environment, with my voice, most blind listeners preferred the microphone I already owned. Muse preferred the Shure when it weighted noise floor and low-end rumble more heavily. That disagreement is part of the story, not an inconvenience to hide.
-
-That is a much more useful conclusion for a purchasing decision than any internet ranking of "best microphones for creators."
-
-## What I might try next
-
-I am considering returning the SM7dB.
-
-Before I do, Muse had two practical suggestions worth taking seriously.
-
-First, try one more SM7dB take really close, about two inches, slightly off axis. The SM7 can sound thin and dull from even a few inches too far, and that alone could explain some of the loss.
-
-Second, if I keep testing XLR at all, try one condenser rather than another dynamic. The SM7dB and the Yeti are opposites: a dark dynamic versus a bright condenser. If the Yeti won most of the listens, the useful next question is whether a good XLR condenser beats my Yeti, or whether the Yeti just suits my voice and room.
-
-A microphone such as the RØDE NT1 is one possible candidate.
-
-The comparison would then be:
-
-- Blue Yeti condenser + built-in USB interface
-- versus an XLR condenser + MOTU M2
-
-If an XLR condenser consistently beats the Yeti in another set of blind tests, then the SM7dB may simply have been the wrong microphone for my voice.
-
-If the Yeti wins again, I will probably return the MOTU as well and accept the much cheaper conclusion: the microphone I already owned works extremely well for me.
-
-## What I'd recommend before spending hundreds
-
-If you are thinking about upgrading your microphone because you saw someone with a big broadcast mic on YouTube, here is the short version of what I learned:
+If you are thinking about upgrading because you saw someone with a big broadcast mic on YouTube:
 
 1. Test in the environment where you actually record.
 2. Record the kind of material you actually publish.
 3. Hide the brand names from whoever is listening, including yourself if you can.
-4. Expectation bias is real. Expensive gear sounds more expensive when you know it is expensive.
-5. Diminishing returns show up fast once you already have a competent microphone.
-6. Technical reputation and subjective preference are not the same thing.
-
-Or shorter:
+4. Expectation bias is real.
+5. Technical reputation and subjective preference are not the same thing.
 
 Don't buy the microphone that is supposed to sound better.
 
 Buy the microphone that actually sounds better on you.
 
-## Spoiler: which mic was which
-
-If you want to keep any remaining mystery intact, stop here.
-
-For the named comparisons above:
+### Which mic was which
 
 - Mic 1 was the Shure SM7dB
 - Mic 2 was the Blue Yeti
@@ -318,6 +236,5 @@ For the named comparisons above:
 - SEALs was the Blue Yeti
 - Delta Force was the Shure SM7dB
 
-For most of the ChatGPT and Slack rounds, the preferred recording was the cheaper USB condenser I already owned.
-
-The exception was Muse on Mic 1 vs. Mic 2. Muse preferred Mic 1, which was the Shure SM7dB.
+</div>
+</details>
