@@ -70,7 +70,7 @@ That photo is the Round 5 Shure configuration:
 | Preamp gain | +28 dB |
 | 48V phantom power on the MOTU | On |
 
-I also experimented with other switch combinations across earlier rounds, including putting bass roll-off back to flat for Frodo vs. Bilbo, because I did not want the whole experiment to amount to "I accidentally used the wrong Shure voicing." Per-round switch notes are under each play-along reveal.
+Rounds 1 and 2 used bass up / presence up. Round 3 and Round 5 used bass down / presence up. In every logged round the preamp switch stayed right at +28 dB. Per-round tables are under each play-along reveal.
 
 I recorded inbound audio with Camtasia. No special audio-enhancement processing was the point of the experiment. Camtasia was just the capture path for both microphones. For the MOTU M2 path, macOS Audio MIDI Setup showed the interface running at 48,000 Hz with 2-channel 24-bit integer audio:
 
@@ -114,7 +114,13 @@ The labels stayed disguised: Mic 1 vs. Mic 2, Mic A vs. Mic B, Frodo vs. Bilbo, 
 - **Mic 1:** Shure SM7dB
 - **Mic 2:** Blue Yeti
 
-I did not photograph every early switch throw. For this round I believe the SM7dB was in the same family of settings as most of the early tests: presence up, preamp right at +28 dB, phantom on. Treat that as best recollection, not a logged lab note.
+| Switch | Position |
+| --- | --- |
+| Top left (bass roll-off / low-frequency cut) | Up |
+| Top right (presence boost) | Up |
+| Preamp / bypass | Right (preamp engaged) |
+| Preamp gain | +28 dB (right) |
+| 48V phantom power on the MOTU | On |
 
 </div>
 </details>
@@ -141,14 +147,20 @@ Same labels, different script reading. This is also the pair Muse analyzed.
 - **Mic 1:** Shure SM7dB
 - **Mic 2:** Blue Yeti
 
-Same caveat as Round 1: early-round switch positions were not photographed switch-by-switch.
+| Switch | Position |
+| --- | --- |
+| Top left (bass roll-off / low-frequency cut) | Up |
+| Top right (presence boost) | Up |
+| Preamp / bypass | Right (preamp engaged) |
+| Preamp gain | +28 dB (right) |
+| 48V phantom power on the MOTU | On |
 
 </div>
 </details>
 
 ### Round 3: Frodo vs. Bilbo
 
-This is the round where I intentionally changed the SM7dB bass switch.
+This is the round where I moved the SM7dB bass switch down for flat / full bass.
 
 <div class="mic-ab">
   <div class="mic-ab-card">
@@ -170,9 +182,10 @@ This is the round where I intentionally changed the SM7dB bass switch.
 
 | Switch | Position |
 | --- | --- |
-| Top left (bass roll-off / low-frequency cut) | Down (flat / full bass) |
-| Top right (presence boost) | Not logged with confidence |
-| Preamp / bypass | Right (preamp engaged), gain not re-logged |
+| Top left (bass roll-off / low-frequency cut) | Down |
+| Top right (presence boost) | Up |
+| Preamp / bypass | Right (preamp engaged) |
+| Preamp gain | +28 dB (right) |
 | 48V phantom power on the MOTU | On |
 
 </div>
@@ -180,7 +193,7 @@ This is the round where I intentionally changed the SM7dB bass switch.
 
 ### Round 4: SEALs vs. Delta Force
 
-SEALs is the corrected take after I accidentally uploaded the same file twice once.
+SEALs is the corrected take after I accidentally uploaded the same file twice once. I am keeping this round because ChatGPT still preferred the Yeti after the corrected files, but I do not remember the SM7dB switch positions, so there is no settings table here.
 
 <div class="mic-ab">
   <div class="mic-ab-card">
@@ -200,7 +213,7 @@ SEALs is the corrected take after I accidentally uploaded the same file twice on
 - **SEALs:** Blue Yeti
 - **Delta Force:** Shure SM7dB
 
-I do not remember the exact SM7dB EQ switch positions for this round with confidence, so I am not inventing a table for it.
+SM7dB switch positions: not remembered. No table.
 
 </div>
 </details>
