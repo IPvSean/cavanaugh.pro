@@ -2783,7 +2783,56 @@ a.highlight-item {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-md);
-  margin: var(--space-lg) 0 var(--space-xl);
+  margin: var(--space-lg) 0 var(--space-md);
+}
+
+.mic-round-reveal {
+  margin: 0 0 var(--space-2xl);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-elevated);
+  overflow: hidden;
+}
+
+.mic-round-reveal > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.7rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  user-select: none;
+}
+
+.mic-round-reveal > summary::-webkit-details-marker {
+  display: none;
+}
+
+.mic-round-reveal > summary::before {
+  content: "▸ ";
+  color: var(--color-accent);
+}
+
+.mic-round-reveal[open] > summary::before {
+  content: "▾ ";
+}
+
+.mic-round-reveal[open] > summary {
+  color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.mic-round-reveal-body {
+  padding: 0.85rem 1rem 1rem;
+}
+
+.mic-round-reveal-body ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.mic-round-reveal-body li {
+  margin-bottom: 0.25rem;
 }
 
 .mic-ab-card {

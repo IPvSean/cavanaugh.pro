@@ -89,7 +89,7 @@ The labels stayed disguised: Mic 1 vs. Mic 2, Mic A vs. Mic B, Frodo vs. Bilbo, 
 
 <div class="mic-play-prompt" markdown="1">
 
-**Don't scroll to the results yet.** Put on headphones, listen to all four pairs, and write down your picks. Microphone identities stay hidden until you reveal them.
+**Put on headphones.** Listen to each pair, pick a winner, then open that round's reveal if you want the microphone identities. When you are done with all four, open the listener results below.
 
 </div>
 
@@ -106,6 +106,16 @@ The labels stayed disguised: Mic 1 vs. Mic 2, Mic A vs. Mic B, Frodo vs. Bilbo, 
   </div>
 </div>
 
+<details class="mic-round-reveal">
+<summary>Reveal which mic was which</summary>
+<div class="mic-round-reveal-body" markdown="1">
+
+- **Mic 1:** Shure SM7dB
+- **Mic 2:** Blue Yeti
+
+</div>
+</details>
+
 ### Round 2: Mic 1 vs. Mic 2, Take B
 
 Same labels, different script reading. This is also the pair Muse analyzed.
@@ -120,6 +130,16 @@ Same labels, different script reading. This is also the pair Muse analyzed.
     <audio controls preload="metadata" src="/assets/audio/mic-test/mic2-test2.m4a">Your browser does not support the audio element.</audio>
   </div>
 </div>
+
+<details class="mic-round-reveal">
+<summary>Reveal which mic was which</summary>
+<div class="mic-round-reveal-body" markdown="1">
+
+- **Mic 1:** Shure SM7dB
+- **Mic 2:** Blue Yeti
+
+</div>
+</details>
 
 ### Round 3: Frodo vs. Bilbo
 
@@ -136,6 +156,16 @@ This is the round where the SM7dB had bass roll-off turned off.
   </div>
 </div>
 
+<details class="mic-round-reveal">
+<summary>Reveal which mic was which</summary>
+<div class="mic-round-reveal-body" markdown="1">
+
+- **Frodo:** Blue Yeti
+- **Bilbo:** Shure SM7dB
+
+</div>
+</details>
+
 ### Round 4: SEALs vs. Delta Force
 
 SEALs is the corrected take after I accidentally uploaded the same file twice once.
@@ -151,8 +181,18 @@ SEALs is the corrected take after I accidentally uploaded the same file twice on
   </div>
 </div>
 
+<details class="mic-round-reveal">
+<summary>Reveal which mic was which</summary>
+<div class="mic-round-reveal-body" markdown="1">
+
+- **SEALs:** Blue Yeti
+- **Delta Force:** Shure SM7dB
+
+</div>
+</details>
+
 <details class="mic-reveal">
-<summary>Reveal results</summary>
+<summary>Reveal what the listeners chose</summary>
 <div class="mic-reveal-body" markdown="1">
 
 ## ChatGPT went 4 for 4 for the Yeti
@@ -228,15 +268,6 @@ If you are thinking about upgrading because you saw someone with a big broadcast
 Don't buy the microphone that is supposed to sound better.
 
 Buy the microphone that actually sounds better on you.
-
-### Which mic was which
-
-- Mic 1 was the Shure SM7dB
-- Mic 2 was the Blue Yeti
-- Bilbo was the Shure SM7dB
-- Frodo was the Blue Yeti
-- SEALs was the Blue Yeti
-- Delta Force was the Shure SM7dB
 
 </div>
 </details>
