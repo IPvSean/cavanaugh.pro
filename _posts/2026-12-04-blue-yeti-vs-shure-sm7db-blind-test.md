@@ -23,8 +23,6 @@ That is about $760 after tax for the new setup, versus the much cheaper USB cond
 
 I expected an obvious upgrade. That is not what happened.
 
-The weirdest part was not that ChatGPT picked the Yeti. It described why it preferred one recording, assumed that recording must be the Shure, and was wrong.
-
 </div>
 <div class="post-with-short-media">
   <div class="video-embed video-embed-short">
@@ -99,7 +97,7 @@ The labels stayed disguised: Mic 1 vs. Mic 2, Mic A vs. Mic B, Frodo vs. Bilbo, 
 
 <div class="mic-play-prompt" markdown="1">
 
-**Put on headphones.** Listen to each pair, pick a winner, then open that round's reveal if you want the microphone identities and SM7dB switch positions. When you are done with the rounds, open the listener results below.
+**Put on headphones.** Listen to each pair, pick a winner, then open that round's reveal if you want the microphone identities and SM7dB switch positions. When you are done with the rounds, hit **Read more** below for the rest of the story.
 
 </div>
 
@@ -202,7 +200,7 @@ This is the round where I kept the SM7dB bass switch up / flat on purpose, to se
 
 ### Round 4: SEALs vs. Delta Force
 
-SEALs is the corrected take after I accidentally uploaded the same file twice once. Like Round 3, this was another try with bass roll-off off / flat, to see whether keeping more low end would make the Shure sound richer.
+Like Round 3, this was another try with bass roll-off off / flat, to see whether keeping more low end would make the Shure sound richer.
 
 <div class="mic-ab">
   <div class="mic-ab-card">
@@ -267,7 +265,10 @@ A later take with photographed SM7dB switch positions. This is the one with bass
 </details>
 
 <details class="mic-reveal">
-<summary>Reveal what the listeners chose</summary>
+<summary>
+  <span class="mic-reveal-label">Read more…</span>
+  <span class="mic-reveal-sub">What the listeners chose, Muse, and the rest of the post</span>
+</summary>
 <div class="mic-reveal-body" markdown="1">
 
 ## ChatGPT went 4 for 4 for the Yeti
@@ -291,7 +292,7 @@ Changing the SM7dB EQ story did not flip it. For Frodo vs. Bilbo I kept bass rol
 
 ![Slack message preferring Frodo over Bilbo, with the reveal that Frodo was the Yeti and the Shure had bass roll-off off](/assets/images/mic-test-slack-frodo-bilbo.png)
 
-There was also an invalid SEALs vs. Delta Force attempt where I accidentally supplied the same audio twice. ChatGPT correctly detected the duplicates, so that comparison was discarded. After I supplied the correct SEALs recording, it still preferred the Yeti. For that corrected Round 4, bass was up / flat again, with the internal preamp engaged and 48V phantom on. Presence and exact preamp gain were not re-logged. The ChatGPT / Slack preference on Rounds 1 through 4 still favored the Yeti.
+Round 4 was the same idea: bass up / flat, preamp engaged, 48V phantom on. Presence and exact preamp gain were not re-logged. ChatGPT still preferred the Yeti. Across Rounds 1 through 4, the ChatGPT / Slack preference favored the Yeti.
 
 ## But the measurements told a different story
 
