@@ -54,14 +54,14 @@ The SM7dB went into input 1 of the MOTU M2 over XLR.
 
 I enabled 48V phantom power on the MOTU so the SM7dB's internal active preamp had power. The SM7dB's internal preamp was enabled, not bypassed. I spoke into the correct end of the microphone, through the large foam windscreen. Gain on the MOTU was set to a reasonable recording level without intentional clipping.
 
-I also checked the unglamorous thing: was I accidentally talking into the wrong side of the mic? No.
-
 For most of the testing I used this SM7dB configuration:
 
-- Bass roll-off / low-frequency cut: ON
-- Presence boost: ON
-- Internal preamp: ON
-- 48V phantom power on the MOTU: ON
+| Setting | Value |
+| --- | --- |
+| Bass roll-off / low-frequency cut | ON |
+| Presence boost | ON |
+| Internal preamp | ON |
+| 48V phantom power on the MOTU | ON |
 
 The SM7dB sounded darker than the Yeti on my voice, so the idea was to cut some low-frequency / proximity buildup and add a little upper-mid presence and intelligibility.
 
