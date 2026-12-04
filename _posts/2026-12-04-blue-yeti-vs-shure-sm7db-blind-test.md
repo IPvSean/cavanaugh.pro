@@ -70,7 +70,7 @@ That photo is the Round 5 Shure configuration:
 | Preamp gain | +28 dB |
 | 48V phantom power on the MOTU | On |
 
-Rounds 1 and 2 used bass up / presence up. Round 3 and Round 5 used bass down / presence up. In every logged round the preamp switch stayed right at +28 dB. Per-round tables are under each play-along reveal.
+Rounds 1 and 2 used bass up / presence up. Rounds 3, 4, and 5 used bass down for flat / full bass. Where presence and preamp gain were logged, presence was up and the preamp stayed right at +28 dB. Per-round tables are under each play-along reveal.
 
 I recorded inbound audio with Camtasia. No special audio-enhancement processing was the point of the experiment. Camtasia was just the capture path for both microphones. For the MOTU M2 path, macOS Audio MIDI Setup showed the interface running at 48,000 Hz with 2-channel 24-bit integer audio:
 
@@ -193,7 +193,7 @@ This is the round where I moved the SM7dB bass switch down for flat / full bass.
 
 ### Round 4: SEALs vs. Delta Force
 
-SEALs is the corrected take after I accidentally uploaded the same file twice once. I am keeping this round because ChatGPT still preferred the Yeti after the corrected files, but I do not remember the SM7dB switch positions, so there is no settings table here.
+SEALs is the corrected take after I accidentally uploaded the same file twice once. Like Round 3, this was another try with the SM7dB bass roll-off off, to see whether keeping more low end would make the Shure sound richer.
 
 <div class="mic-ab">
   <div class="mic-ab-card">
@@ -213,7 +213,13 @@ SEALs is the corrected take after I accidentally uploaded the same file twice on
 - **SEALs:** Blue Yeti
 - **Delta Force:** Shure SM7dB
 
-SM7dB switch positions: not remembered. No table.
+| Switch | Position |
+| --- | --- |
+| Top left (bass roll-off / low-frequency cut) | Down (off / flat / full bass) |
+| Top right (presence boost) | Not logged |
+| Preamp / bypass | Right (preamp engaged) |
+| Preamp gain | Not re-logged |
+| 48V phantom power on the MOTU | On |
 
 </div>
 </details>
@@ -276,7 +282,7 @@ Changing the SM7dB EQ did not flip it. For Frodo vs. Bilbo I put the top-left ba
 
 ![Slack message preferring Frodo over Bilbo, with the reveal that Frodo was the Yeti and the Shure had bass roll-off off](/assets/images/mic-test-slack-frodo-bilbo.png)
 
-There was also an invalid SEALs vs. Delta Force attempt where I accidentally supplied the same audio twice. ChatGPT correctly detected the duplicates, so that comparison was discarded. After I supplied the correct SEALs recording, it still preferred the Yeti. I do not remember every SM7dB EQ switch for SEALs vs. Delta Force. I do know I experimented across the testing, including the photographed Round 5 settings, and the ChatGPT / Slack preference on Rounds 1 through 4 still favored the Yeti.
+There was also an invalid SEALs vs. Delta Force attempt where I accidentally supplied the same audio twice. ChatGPT correctly detected the duplicates, so that comparison was discarded. After I supplied the correct SEALs recording, it still preferred the Yeti. For that corrected Round 4, the SM7dB bass roll-off was down / off again for flat / full bass, with the internal preamp engaged and 48V phantom on. Presence and exact preamp gain were not re-logged. The ChatGPT / Slack preference on Rounds 1 through 4 still favored the Yeti.
 
 ## But the measurements told a different story
 
