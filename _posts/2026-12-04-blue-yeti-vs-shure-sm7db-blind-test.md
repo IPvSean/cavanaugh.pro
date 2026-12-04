@@ -2,7 +2,7 @@
 layout: post
 title: "I Spent $760 on a New Microphone Setup. Blind Listeners Kept Choosing My Blue Yeti."
 date: 2026-12-04
-subtitle: "My co-workers and ChatGPT kept picking the Yeti. Audio analysis picked the Shure."
+subtitle: "My co-workers and ChatGPT kept picking the Yeti. Muse picked the Shure."
 tags: [audio, microphones, content-creation, experiment]
 ---
 
