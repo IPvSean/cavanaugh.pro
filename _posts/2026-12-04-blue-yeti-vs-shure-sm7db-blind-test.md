@@ -9,14 +9,14 @@ tags: [audio, microphones, content-creation, experiment]
 <div class="post-with-short">
 <div class="post-with-short-copy" markdown="1">
 
-I already owned a [Blue Yeti](https://a.co/d/08b9shP6) USB microphone. I bought it on January 18, 2024 for about $130. As of December 2026, the same listing is down around [$69.99 before tax](https://a.co/d/03OdSBVK). It had been good enough for technical videos, demos, meetings, and voiceover work for a long time.
+I already owned a [Blue Yeti](https://a.co/d/08b9shP6) USB microphone. I bought it on January 18, 2024 for about $130. As of December 2026, the same listing is down around [$69.99 before tax](https://a.co/d/08b9shP6). It had been good enough for technical videos, demos, meetings, and voiceover work for a long time.
 
 Then I decided I wanted "better audio."
 
 So I bought the setup that every content-creator thread seems to recommend eventually:
 
 - [Shure SM7dB Dynamic Vocal Mic with Preamp for Streaming](https://a.co/d/0aku9v2y), $493.43 including tax
-- Motu M2 2x2 USB-C Audio Interface with XLR-XLR Cable Bundle, $214.95 including tax
+- [Motu M2 2x2 USB-C Audio Interface with XLR-XLR Cable Bundle](https://a.co/d/03OdSBVK), $214.95 including tax
 - [Heavy Duty Desk Mic Stand](https://a.co/d/0eFJmL8B) for the SM7dB, $51.57 including tax, because the Shure does not come with a stand
 
 That is about $760 after tax for the new setup, versus the much cheaper USB condenser already sitting on my desk.
