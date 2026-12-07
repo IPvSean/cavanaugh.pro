@@ -9,7 +9,7 @@ tags: [audio, microphones, content-creation, experiment]
 <div class="post-with-short">
 <div class="post-with-short-copy" markdown="1">
 
-I already owned a [Blue Yeti](https://a.co/d/08b9shP6) USB microphone. I bought it on January 18, 2024 for about $130. As of December 2026, the same listing is down around [$69.99 before tax](https://a.co/d/08b9shP6). It had been good enough for technical videos, demos, meetings, and voiceover work for a long time.
+I already owned a [Blue Yeti](https://a.co/d/08b9shP6) USB microphone. I bought it on January 18, 2024 for about $130. As of December 2026, the same listing is down around $69.99 before tax. It had been good enough for technical videos, demos, meetings, and voiceover work for a long time.
 
 Then I decided I wanted "better audio."
 
